@@ -1,0 +1,35 @@
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+div{
+    background-color: #111;
+    padding: 2px 20px 20px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+h1{
+    text-align: center;
+}
+h2{
+    color: white
+}
+
+p{
+    color: #b2b2b2;
+}
+
+span{
+    color: #febe01
+}
+
+button{
+    text-align: center;
+    background-color: #febe01;
+    color: #332200;
+    border-radius: 4px;
+    height: 30px;
+}
